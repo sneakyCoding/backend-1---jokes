@@ -1,0 +1,21 @@
+{
+  "name": "chaicode",
+  "version": "1.0.0",
+  "description": "learning",
+  "keywords": [
+    "chai",
+    "node",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "kalash sharma",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
